@@ -27,17 +27,17 @@ export const PERSONAL = {
   projectsDone: "8+",
   // githubStars: "8k+",
   clientSatisfaction: "100%",
-  ctaResume: "/CV-Fadhil-Firdaus-Adha.pdf",    // put your resume PDF in /public/
+  ctaResume: "/CV_Fadhil_Firdaus_Adha_2026.pdf",    // put your resume PDF in /public/
 };
 
 // ─── NAV ───────────────────────────────────────────────────────────────────────
 export const NAV_ITEMS: NavItem[] = [
-  { label: "Home",         href: "#home" },
-  { label: "Skills",       href: "#skills" },
-  { label: "Process",      href: "#process" },
-  { label: "Projects",     href: "#projects" },
+  { label: "Home", href: "#home" },
+  { label: "Skills", href: "#skills" },
+  { label: "Process", href: "#process" },
+  { label: "Projects", href: "#projects" },
   { label: "Certificates", href: "#certificates" },
-  { label: "Guestbook",    href: "#testimonials" },
+  { label: "Guestbook", href: "#testimonials" },
 ];
 
 // ─── SKILLS ────────────────────────────────────────────────────────────────────
@@ -77,35 +77,35 @@ export const TECH_STACKS: TechStack[] = [
   {
     category: "Frontend",
     items: [
-      { name: "Next.js",     color: "#ffffff", bg: "#111111" },
-      { name: "React",       color: "#61DAFB", bg: "#0a1628" },
-      { name: "TypeScript",  color: "#3178C6", bg: "#e8f0fc" },
-      { name: "Tailwind",    color: "#06B6D4", bg: "#ecfeff" },
+      { name: "Next.js", color: "#ffffff", bg: "#111111" },
+      { name: "React", color: "#61DAFB", bg: "#0a1628" },
+      { name: "TypeScript", color: "#3178C6", bg: "#e8f0fc" },
+      { name: "Tailwind", color: "#06B6D4", bg: "#ecfeff" },
     ],
   },
   {
     category: "Backend",
     items: [
-      { name: "NestJS",      color: "#E0234E", bg: "#fce8ec" },
-      { name: "Laravel",     color: "#FF2D20", bg: "#ffeae8" },
-      { name: "Node.js",     color: "#339933", bg: "#e8f5e9" },
-      { name: "PHP",         color: "#777BB4", bg: "#eff0f7" },
+      { name: "NestJS", color: "#E0234E", bg: "#fce8ec" },
+      { name: "Laravel", color: "#FF2D20", bg: "#ffeae8" },
+      { name: "Node.js", color: "#339933", bg: "#e8f5e9" },
+      { name: "PHP", color: "#777BB4", bg: "#eff0f7" },
     ],
   },
   {
     category: "Database & Infra",
     items: [
-      { name: "Supabase",    color: "#3ECF8E", bg: "#eaf9f1" },
-      { name: "MySQL",       color: "#4479A1", bg: "#ecf2f6" },
-      { name: "Docker",      color: "#2496ED", bg: "#e8f4fd" },
-      { name: "Git",         color: "#F05032", bg: "#fdedea" },
+      { name: "Supabase", color: "#3ECF8E", bg: "#eaf9f1" },
+      { name: "MySQL", color: "#4479A1", bg: "#ecf2f6" },
+      { name: "Docker", color: "#2496ED", bg: "#e8f4fd" },
+      { name: "Git", color: "#F05032", bg: "#fdedea" },
     ],
   },
   {
     category: "Game & Interactive",
     items: [
-      { name: "Unity",       color: "#000000", bg: "#f3f4f6" },
-      { name: "C#",          color: "#239120", bg: "#e8f4e8" },
+      { name: "Unity", color: "#000000", bg: "#f3f4f6" },
+      { name: "C#", color: "#239120", bg: "#e8f4e8" },
     ],
   },
 ];
@@ -191,32 +191,32 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
   {
     title: "Skills",
     links: [
-      { label: "Frontend",   href: "#skills" },
-      { label: "Backend",    href: "#skills" },
-      { label: "DevOps",     href: "#skills" },
+      { label: "Frontend", href: "#skills" },
+      { label: "Backend", href: "#skills" },
+      { label: "DevOps", href: "#skills" },
     ],
   },
   {
     title: "Tentang",
     links: [
-      { label: "Process",    href: "#process" },
+      { label: "Process", href: "#process" },
       { label: "Certificates", href: "#certificates" },
-      { label: "Guestbook",  href: "#testimonials" },
+      { label: "Guestbook", href: "#testimonials" },
     ],
   },
   {
     title: "Kontak",
     links: [
       { label: "Email Saya", href: "mailto:fadhil.firadha@email.com" },
-      { label: "LinkedIn",   href: "#" },
-      { label: "GitHub",     href: "https://github.com/keydil" },
+      { label: "LinkedIn", href: "#" },
+      { label: "GitHub", href: "https://github.com/keydil" },
     ],
   },
   {
     title: "Resources",
     links: [
-      { label: "Resume",     href: "/CV-Fadhil-Firdaus-Adha.pdf", badge: "PDF" },
-      { label: "Blog",       href: "#",           badge: "Soon" },
+      { label: "Resume", href: "/CV-Fadhil-Firdaus-Adha.pdf", badge: "PDF" },
+      { label: "Blog", href: "#", badge: "Soon" },
     ],
   },
 ];
