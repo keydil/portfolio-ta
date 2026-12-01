@@ -8,7 +8,7 @@ import { EDUCATION } from "@/lib/constants";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const DESKTOP_LIMIT = 6;
-const MOBILE_LIMIT  = 4;
+const MOBILE_LIMIT = 4;
 
 function nameFromUrl(url: string): string {
   try {
@@ -31,11 +31,11 @@ function buildColumns(items: CertificateRow[], count: number): CertificateRow[][
 }
 
 export function CertificatesSection() {
-  const [certs, setCerts]           = useState<CertificateRow[]>([]);
-  const [loading, setLoading]       = useState(true);
+  const [certs, setCerts] = useState<CertificateRow[]>([]);
+  const [loading, setLoading] = useState(true);
   const [showAllMobile, setShowAllMobile] = useState(false);
   const [showAllDesktop, setShowAllDesktop] = useState(false);
-  const [selected, setSelected]     = useState<CertificateRow | null>(null);
+  const [selected, setSelected] = useState<CertificateRow | null>(null);
   const [selectedIdx, setSelectedIdx] = useState(0);
 
   useEffect(() => {
@@ -59,9 +59,9 @@ export function CertificatesSection() {
   useEffect(() => {
     if (!selected) return;
     const handler = (e: KeyboardEvent) => {
-      if (e.key === "Escape")      setSelected(null);
-      if (e.key === "ArrowRight")  navigate(1);
-      if (e.key === "ArrowLeft")   navigate(-1);
+      if (e.key === "Escape") setSelected(null);
+      if (e.key === "ArrowRight") navigate(1);
+      if (e.key === "ArrowLeft") navigate(-1);
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
@@ -69,7 +69,7 @@ export function CertificatesSection() {
 
   // Sliced lists
   const desktopCerts = showAllDesktop ? certs : certs.slice(0, DESKTOP_LIMIT);
-  const mobileCerts  = showAllMobile  ? certs : certs.slice(0, MOBILE_LIMIT);
+  const mobileCerts = showAllMobile ? certs : certs.slice(0, MOBILE_LIMIT);
 
   const desktopCols = buildColumns(desktopCerts, 3);
 
@@ -174,7 +174,7 @@ export function CertificatesSection() {
 
         {/* Resume */}
         <div className="flex justify-center">
-          <a href="/CV-Fadhil-Firdaus-Adha.pdf" target="_blank" rel="noreferrer"
+          <a href="/CV_Fadhil_Firdaus_Adha_2026.pdf" target="_blank" rel="noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[#1a2060]/30 text-[#1a2060] font-semibold text-sm hover:bg-indigo-50 transition-colors">
             Download Full Resume
             <span className="w-7 h-7 rounded-full border border-[#1a2060]/30 flex items-center justify-center text-xs">↓</span>
@@ -200,8 +200,8 @@ export function CertificatesSection() {
 // ── Single card ───────────────────────────────────────────────────────────────
 function CertCard({ cert, onClick }: { cert: CertificateRow; onClick: () => void }) {
   const [loaded, setLoaded] = useState(false);
-  const [error, setError]   = useState(false);
-  const src  = resolveImageUrl(cert.Img);
+  const [error, setError] = useState(false);
+  const src = resolveImageUrl(cert.Img);
   const name = nameFromUrl(cert.Img ?? "");
 
   return (
@@ -250,7 +250,7 @@ function Lightbox({ cert, idx, total, onClose, onPrev, onNext }: {
   cert: CertificateRow; idx: number; total: number;
   onClose: () => void; onPrev: () => void; onNext: () => void;
 }) {
-  const src  = resolveImageUrl(cert.Img);
+  const src = resolveImageUrl(cert.Img);
   const name = nameFromUrl(cert.Img ?? "");
 
   return (
