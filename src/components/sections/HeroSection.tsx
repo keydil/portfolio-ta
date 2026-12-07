@@ -196,7 +196,6 @@ function Stats() {
   return (
     <div className="flex flex-wrap items-center justify-center md:justify-start gap-6">
       {[
-        { value: PERSONAL.yearsExp,           label: "Years Exp."   },
         { value: PERSONAL.projectsDone,        label: "Projects"     },
         // { value: PERSONAL.githubStars,         label: "GitHub Stars" },
         { value: PERSONAL.clientSatisfaction,  label: "Client Sat."  },
@@ -267,13 +266,6 @@ function PhotoCard({ tech }: { tech: { name: string; color: string; bg: string }
           </span>
         ))}
         <span className="text-[10px] text-gray-400 font-semibold">+more</span>
-      </div>
-
-      {/* Years exp badge */}
-      <div className="absolute -bottom-4 -right-4 bg-[#1a2060] rounded-2xl px-3.5 py-2.5 shadow-lg flex flex-col items-center z-10"
-        style={{ boxShadow: "0 8px 24px rgba(26,32,96,0.28)" }}>
-        <span className="text-xl font-black text-white leading-none">{PERSONAL.yearsExp}</span>
-        <span className="text-[9px] text-white/60 leading-tight text-center mt-0.5">Years<br />Exp.</span>
       </div>
     </div>
   );

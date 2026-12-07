@@ -23,7 +23,6 @@ export const PERSONAL = {
   location: "Bandung, Indonesia",
   timezone: "UTC+7",
   available: true,             // toggle the green "Available for hire" badge
-  yearsExp: "2+",
   projectsDone: "8+",
   // githubStars: "8k+",
   clientSatisfaction: "100%",
